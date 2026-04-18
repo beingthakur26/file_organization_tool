@@ -1,0 +1,13 @@
+# File Organizer Pro v2 — Dependencies
+# Install all at once:  pip install -r requirements.txt
+
+# ── AI (optional but recommended) ────────────────────────────
+google-genai              # Gemini AI for smart categorization & rename (new SDK)
+
+# ── File reading (optional but recommended) ───────────────────
+PyMuPDF                   # Read PDF content  (import fitz)
+python-docx               # Read DOCX content (import docx)
+Pillow                    # Image preview     (import PIL)
+
+# ── Auto-Watch (optional) ─────────────────────────────────────
+watchdog                  # Monitor folder for new files in real time
